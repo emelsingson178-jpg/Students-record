@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reports</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="sidebar-header">
+  <img src="logo5.png" class="logo">
+  <div class="title-group">
+    <h2>Student Record Management System for RBEMNHS</h2>
+    
+  </div>
+</div>
+
+    <ul>
+      <li onclick="location.href='dashboard.html'">📊 Dashboard</li>
+      <li onclick="location.href='students.html'">📋 Students</li>
+      <li onclick="location.href='add.html'">➕ Add Student</li>
+      <li onclick="location.href='active.html'">👨‍🎓 Active Students</li>
+      <li class="active">📄 Reports</li>
+      <li onclick="logout()">🚪 Logout</li>
+    </ul>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <h2>📄 Reports Overview</h2>
+
+  <div class="report-actions">
+    <button onclick="generateReport()">Generate Report</button>
+    <button onclick="downloadPDF()">Download PDF</button>
+    <button onclick="printReport()">Print</button>
+  </div>
+
+  <div id="reportPreview" class="report-box"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

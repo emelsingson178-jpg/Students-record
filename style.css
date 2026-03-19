@@ -1,0 +1,513 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6f9;
+}
+
+/* LAYOUT */
+.dashboard {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #7f8c8d;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.sidebar li:hover {
+  background: #gray;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 10px;
+  color: black;
+  text-align: center;
+}
+
+.gray {
+  background: #bdc3c7;
+}
+
+.green {
+  background: #2ecc71;
+  color: white;
+}
+
+.red {
+  background: #e74c3c;
+  color: white;
+}
+
+/* SECTIONS */
+.section {
+  margin-top: 20px;
+}
+
+/* INPUT */
+input {
+  display: block;
+  width: 300px;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* BUTTON */
+button {
+  padding: 10px;
+  background: #3498db;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #ecf0f1;
+  margin-top: 5px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.dashboard { display:flex; }
+.sidebar { width:220px; height:100vh; background:#7f8c8d; color:white; padding:20px; }
+.sidebar ul { list-style:none; padding:0; }
+.sidebar li { padding:12px; cursor:pointer; border-radius:5px; }
+.sidebar li:hover { background:#95a5a6; }
+.sidebar li.active { background:#2c3e50; }
+.main { flex:1; padding:20px; }
+.cards { display:flex; gap:20px; }
+.card { flex:1; padding:20px; border-radius:10px; text-align:center; }
+.gray { background:#bdc3c7; }
+.green { background:#2ecc71; color:white; }
+.red { background:#e74c3c; color:white; }
+.section { margin-top:20px; }
+input { display:block; width:300px; padding:10px; margin:10px 0; }
+button { padding:10px; background:#3498db; border:none; color:white; cursor:pointer; border-radius:5px; }
+ul { list-style:none; padding:0; }
+li { background:#ecf0f1; margin-top:5px; padding:10px; border-radius:5px; }
+
+.chart-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+#studentChart {
+  max-width: 600px;
+}
+
+/* TOP BAR */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.top-bar input {
+  width: 60%;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.add-btn {
+  background: #2ecc71;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background: #ecf0f1;
+  padding: 12px;
+  text-align: left;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* STATUS */
+.active-status {
+  color: green;
+  font-weight: bold;
+}
+
+.inactive-status {
+  color: red;
+  font-weight: bold;
+}
+
+/* ACTION BUTTONS */
+.action-btn {
+  padding: 5px 10px;
+  margin-right: 5px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.edit {
+  background: #3498db;
+  color: white;
+}
+
+.delete {
+  background: #e74c3c;
+  color: white;
+}
+
+/* FORM GRID - ADD STUDENT */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  max-width: 800px;
+}
+
+/* INPUT STYLE */
+.form-grid input {
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTON */
+.submit-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ERROR BORDER */
+input.invalid {
+  border: 2px solid red;
+}
+
+/* VALID BORDER */
+input.valid {
+  border: 2px solid green;
+}
+
+/* ERROR MESSAGE (floating) */
+input.invalid::after {
+  content: attr(data-error);
+  color: red;
+  font-size: 12px;
+  position: absolute;
+  transform: translateY(35px);
+}
+
+/* ICON */
+input.invalid {
+  background-image: url('data:image/svg+xml;utf8,❌');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+
+input.valid {
+  background-image: url('data:image/svg+xml;utf8,✔');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+/*EDIT FUNCTION*/
+.action-btn.view {
+  background: #3498db;
+  color: white;
+}
+
+.action-btn.edit {
+  background: #f39c12;
+  color: white;
+}
+
+.action-btn.delete {
+  background: #e74c3c;
+  color: white;
+}
+.report-actions {
+  margin-bottom: 20px;
+}
+
+.report-actions button {
+  padding: 10px 15px;
+  margin-right: 10px;
+  border: none;
+  background: #2ecc71;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.report-actions button:hover {
+  background: #27ae60;
+}
+
+.report-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* SEARCH BOX DESIGN */
+.search-box {
+  position: relative;
+}
+
+.search-box input {
+  width: 260px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+  background: #f9f9f9;
+}
+
+/* HOVER EFFECT */
+.search-box input:hover {
+  border-color: #3498db;
+}
+
+/* FOCUS EFFECT */
+.search-box input:focus {
+  border-color: #3498db;
+  background: #fff;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+/* REGISTER */
+/* BACKGROUND */
+.auth-body {
+  margin: 0;
+  height: 100vh;
+  background: #e9edf2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+}
+
+/* CARD */
+.auth-container {
+  background: #f5f6f8;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.auth-container h2 {
+  margin-bottom: 20px;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 10px;
+}
+
+/* INPUT */
+.input-group {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  width: 85%;
+  padding: 12px;
+  padding-right: 40px;
+  border: none;
+  border-radius: 6px;
+  background: #fff;
+  outline: none;
+}
+
+/* ICON */
+.input-group i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #555;
+  cursor: pointer;
+}
+
+/* BUTTON */
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.auth-btn:hover {
+  background: #333;
+}
+
+/* LINK */
+.auth-link {
+  margin-top: 10px;
+}
+
+.auth-link a {
+  text-decoration: none;
+  color: #333;
+}
+
+/* HEADER CONTAINER */
+.sidebar-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 10px;
+}
+
+/* LOGO */
+.logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+/* TITLE GROUP */
+.title-group {
+  text-align: center;
+}
+
+/* SRMS TEXT */
+.title-group h2 {
+  font-size: 16px;
+  color: white;
+  margin: 0;
+}
+
+/* SYSTEM NAME */
+.title-group p {
+  font-size: 11px;
+  color: #ddd;
+  margin: 2px 0;
+}
+
+/* SCHOOL */
+.title-group small {
+  font-size: 10px;
+  color: #bbb;
+}
+
+/* BACKGROUND IMAGE */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url('bg.jpg') no-repeat center center/cover;
+  height: 100vh;
+}
+
+/* DARK OVERLAY (para readable) */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* CENTER WHOLE LOGIN */
+.login-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* HEADER (LOGO + TITLE) */
+.login-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* LOGO */
+.login-logo {
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+/* SYSTEM TITLE */
+.system-name {
+  color: green;
+  font-size: 18px;
+  margin: 0;
+  font-weight: bold;
+}
+
+/* SCHOOL NAME */
+.school-name {
+  color: #ddd;
+  font-size: 13px;
+  margin-top: 5px;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="auth-body">
+
+  <div class="auth-container">
+
+    <!-- LOGO + TITLE -->
+  <div class="login-header">
+    <img src="logo5.png" class="login-logo">
+    <h2 class="system-name">Student Record Management System<br>for RBEMNHS</h2>
+ 
+
+    <h2>Register</h2>
+
+    <!-- NAME -->
+    <div class="input-group">
+      <input type="text" id="regName" placeholder="Enter Name">
+      <i class="fa fa-user"></i>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="input-group">
+      <input type="email" id="regEmail" placeholder="Enter Email">
+      <i class="fa fa-envelope"></i>
+    </div>
+
+    <!-- PASSWORD -->
+    <div class="input-group">
+      <input type="password" id="regPassword" placeholder="Enter Password" id="password">
+      <i class="fa fa-eye-slash toggle-password" onclick="togglePassword('regPassword', this)"></i>
+    </div>
+
+    <!-- CONFIRM PASSWORD -->
+    <div class="input-group">
+      <input type="password" id="regConfirmPassword" placeholder="Confirm Password">
+      <i class="fa fa-eye-slash toggle-password" onclick="togglePassword('regConfirmPassword', this)"></i>
+    </div>
+
+    <button class="auth-btn" onclick="register()">Register</button>
+
+    <p class="auth-link">
+      <a href="index.html">Back to Login</a>
+    </p>
+
+  </div>
+</div>
+
+  <script src="script.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

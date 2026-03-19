@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Active Students</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="sidebar-header">
+  <img src="logo5.png" class="logo">
+  <div class="title-group">
+    <h2>Student Record Management System for RBEMNHS</h2>
+    
+  </div>
+</div> 
+    <ul>
+      <li onclick="location.href='dashboard.html'">📊 Dashboard</li>
+      <li onclick="location.href='students.html'">📋 Students</li>
+      <li onclick="location.href='add.html'">➕ Add Student</li>
+      <li class="active">👨‍🎓 Active Students</li>
+      <li onclick="location.href='reports.html'">📄 Reports</li>
+      <li onclick="logout()">🚪 Logout</li>
+    </ul>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <div class="header">
+  <div>
+    <h2>👨‍🎓 Active Students</h2>
+    <p id="activeCount" class="count-text">0 Active Students</p>
+  </div>
+
+  <div class="search-box">
+  <input type="text" id="searchActive" placeholder=" Search active student..." onkeyup="searchActive()">
+</div>
+</div>
+
+    <table class="student-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Grade</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="activeTable"></tbody>
+    </table>
+
+    <p id="emptyMessage" style="display:none; text-align:center; margin-top:20px;">
+      🚫 No active students found
+    </p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

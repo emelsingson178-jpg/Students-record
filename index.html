@@ -1,0 +1,51 @@
+<!-- ================= index.html (LOGIN PAGE) ================= -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Record Management System</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="auth-body">
+
+  <div class="auth-container">
+
+      <!-- LOGO + TITLE -->
+  <div class="login-header">
+    <img src="logo5.png" class="login-logo">
+    <h2 class="system-name">Student Record Management System<br>for RBEMNHS</h2>
+ 
+
+    <h2>Login</h2>
+
+    <!-- EMAIL -->
+    <div class="input-group">
+      <input type="email" id="loginEmail" placeholder="Enter Email">
+      <i class="fa fa-envelope"></i>
+    </div>
+
+    <!-- PASSWORD -->
+    <div class="input-group">
+      <input type="password" id="loginPassword" placeholder="Enter Password">
+      <i class="fa fa-eye-slash toggle-password" onclick="togglePassword('loginPassword', this)"></i>
+    </div>
+
+    <button class="auth-btn" onclick="login()">Login</button>
+
+    <p class="auth-link">
+      <a href="forgot.html">Forgot Password?</a>
+    </p>
+
+    <p class="auth-link">
+      <a href="register.html">Create Account</a>
+    </p>
+
+  </div>
+   </div>
+
+  <script src="script.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

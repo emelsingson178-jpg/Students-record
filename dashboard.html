@@ -1,0 +1,92 @@
+<!-- ================= UPDATED FULL DASHBOARD SYSTEM ================= -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="sidebar-header">
+  <img src="logo5.png" class="logo">
+  <div class="title-group">
+    <h2>Student Record Management System for RBEMNHS</h2>
+    
+  </div>
+</div>
+
+   <ul>
+  <li class="active">📊 Dashboard</li>
+  <li onclick="location.href='students.html'">📋 Students</li>
+  <li onclick="location.href='add.html'">➕ Add Student</li>
+  <li onclick="location.href='active.html'">👨‍🎓 Active Students</li>
+  <li onclick="location.href='reports.html'">📄 Reports</li>
+  <li onclick="logout()">🚪 Logout</li>
+</ul>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <!-- DASHBOARD -->
+    <div id="dashboardSection" class="section">
+      <h1>Dashboard</h1>
+      <div class="cards">
+        <div class="card gray">
+          <h2 id="totalStudents">0</h2>
+          <p>Students</p>
+        </div>
+        <div class="card green">
+          <h2 id="totalActive">0</h2>
+          <p>Active</p>
+        </div>
+        <div class="card red">
+          <h2 id="totalReports">0</h2>
+          <p>Reports</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-container">
+  <canvas id="studentChart"></canvas>
+
+    <!-- STUDENTS -->
+    <div id="studentsSection" class="section" style="display:none;">
+      <h2>All Students</h2>
+      <ul id="allStudents"></ul>
+    </div>
+
+    <!-- ADD -->
+    <div id="addSection" class="section" style="display:none;">
+      <h2>Add Student</h2>
+      <input type="text" id="studentName" placeholder="Student Name">
+      <input type="text" id="studentGrade" placeholder="Grade">
+      <button onclick="addStudent()">Add Student</button>
+    </div>
+
+    <!-- ACTIVE -->
+    <div id="activeSection" class="section" style="display:none;">
+      <h2>Active Students</h2>
+      <ul id="studentList"></ul>
+    </div>
+
+    <!-- REPORT -->
+    <div id="reportSection" class="section" style="display:none;">
+      <h2>Reports</h2>
+      <button onclick="generateReport()">Generate Report</button>
+      <p id="report"></p>
+    </div>
+
+  </div>
+</div>
+</div>
+
+ <script src="script.js"></script>
+ <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+</html>
